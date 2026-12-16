@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "28.0",
-  "apkUrl": "https://github.com/bdrayhanfc667/patgram-print-app/releases/download/v28/PatgramPrint-KaajerList-v28.apk",
-  "notes": "আপডেট ও ব্যাকআপ বাটন ঠিক করা হয়েছে"
+  "versionCode": 29,
+  "versionName": "2.9",
+  "apkUrl": "https://github.com/bdrayhanfc667/patgram-print-app/releases/download/v2.9/PatgramPrint-KaajerList-v2.9.apk",
+  "notes": "Google Drive অটো ব্যাকআপ যোগ হয়েছে"
 }
